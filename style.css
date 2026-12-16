@@ -1,0 +1,459 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #faf7f0;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Lora', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a1a0e;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.4rem;
+  color: #faf7f0;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  color: #ccc;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-menu a:hover {
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  background-image: url('sky.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-text {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 50px 60px;
+  color: #fff;
+  max-width: 650px;
+}
+
+.hero-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #eee;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #c9a96e;
+  color: #fff;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.btn:hover {
+  background-color: #a88850;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid #2a1a0e;
+  color: #2a1a0e;
+}
+
+.btn-outline:hover {
+  background-color: #2a1a0e;
+  color: #faf7f0;
+}
+
+/* Sections */
+.section {
+  padding: 80px 60px;
+}
+
+.section-dark {
+  background-color: #2a1a0e;
+  color: #faf7f0;
+}
+
+.section-tan {
+  background-color: #ede3ce;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  color: #faf7f0;
+}
+
+/* Two Column Layout */
+.two-col {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.col {
+  flex: 1;
+}
+
+.img-col {
+  height: 450px;
+  overflow: hidden;
+}
+
+.text-col h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2a1a0e;
+}
+
+.text-col p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.text-col .btn {
+  margin-top: 10px;
+}
+
+/* Market Info */
+.market-info {
+  background-color: #ede3ce;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  border-left: 4px solid #c9a96e;
+}
+
+.market-info p {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.market-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* Three Column Menu Cards */
+.three-col {
+  display: flex;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  flex: 1;
+  background-color: #3a2415;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: #faf7f0;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: #bbb;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-family: 'Lora', serif;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: #c9a96e !important;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  height: 300px;
+}
+
+.gallery-img {
+  flex: 1;
+  overflow: hidden;
+}
+
+.gallery-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-img img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Form */
+.contact-wrap {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-wrap h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #2a1a0e;
+}
+
+.contact-wrap > p {
+  color: #555;
+  margin-bottom: 35px;
+  font-size: 0.95rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+input, textarea {
+  padding: 12px 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  width: 100%;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #c9a96e;
+}
+
+textarea {
+  resize: vertical;
+}
+
+form .btn {
+  align-self: center;
+  margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+  background-color: #2a1a0e;
+  color: #faf7f0;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.footer-name {
+  font-family: 'Lora', serif;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  font-size: 0.85rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer p:last-child {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* Tablet - 481px to 955px */
+@media (max-width: 955px) {
+  .section {
+    padding: 60px 30px;
+  }
+
+  .navbar {
+    padding: 15px 25px;
+  }
+
+  .two-col {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .img-col {
+    height: 300px;
+    width: 100%;
+    order: -1;
+  }
+
+  .three-col {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    flex: 1 1 calc(50% - 15px);
+  }
+
+  .gallery {
+    height: 200px;
+  }
+}
+
+/* Mobile - up to 480px */
+@media (max-width: 480px) {
+  .section {
+    padding: 45px 20px;
+  }
+
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .hero {
+    height: 70vh;
+  }
+
+  .hero-text {
+    padding: 30px 25px;
+  }
+
+  .hero-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .two-col {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .img-col {
+    height: 240px;
+    order: -1;
+  }
+
+  .three-col {
+    flex-direction: column;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .gallery {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .gallery-img {
+    height: 200px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
